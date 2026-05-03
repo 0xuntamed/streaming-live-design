@@ -27,14 +27,14 @@ export default function FAQ() {
   const [openIndex, setOpenIndex] = useState(1);
 
   return (
-    <section className="py-24 bg-white">
-      <div className="px-6">
+    <section className="section-space bg-white">
+      <div className="page-shell section-stack">
         <motion.div
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="text-center mb-16"
+          className="section-header"
         >
           <h2 className="text-3xl font-bold mb-4">Common Questions</h2>
         </motion.div>
@@ -43,7 +43,7 @@ export default function FAQ() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="space-y-4"
+          className="mx-auto w-full max-w-4xl space-y-4"
         >
           {faqs.map((faq, index) => (
             <motion.div
@@ -54,7 +54,7 @@ export default function FAQ() {
               transition={{ duration: 0.4, delay: index * 0.1 }}
             >
               <div
-                className={`p-6 rounded-2xl transition-colors cursor-pointer ${openIndex === index
+                className={`cursor-pointer rounded-2xl p-6 transition-colors ${openIndex === index
                     ? "bg-surface-container-low border border-primary-container/10"
                     : "bg-white hover:bg-surface-container-high"
                   }`}

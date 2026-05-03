@@ -1,25 +1,25 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Bolt, Share2, Activity } from "lucide-react";
+import { Bolt, Share2 } from "lucide-react";
 
 export default function Features() {
   return (
-    <section className="py-24 bg-surface-container-low">
-      <div className="px-6">
+    <section className="section-space bg-surface-container-low">
+      <div className="page-shell">
         <motion.div
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="grid md:grid-cols-3 gap-8"
+          className="mx-auto grid max-w-6xl gap-8 md:grid-cols-3"
         >
           <motion.div
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="md:col-span-2 p-10 rounded-4xl bg-white flex flex-col md:flex-row gap-8 items-center border border-outline-variant/10 shadow-sm"
+            className="md:col-span-2 flex flex-col items-center gap-8 rounded-4xl border border-outline-variant/10 bg-white p-10 shadow-sm md:flex-row"
           >
             <div className="flex-1">
               <h3 className="text-2xl font-bold mb-4">Inbuilt Wallet</h3>
@@ -73,9 +73,9 @@ export default function Features() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.4 }}
-            className="md:col-span-2 p-10 rounded-4xl bg-white border border-outline-variant/10 shadow-sm"
+            className="md:col-span-2 rounded-4xl border border-outline-variant/10 bg-white p-10 shadow-sm"
           >
-            <div className="flex justify-between items-start">
+            <div className="flex flex-col gap-8 md:flex-row md:items-start md:justify-between">
               <div>
                 <h3 className="text-2xl font-bold mb-4">Audience Heatmaps</h3>
                 <p className="text-base text-secondary">

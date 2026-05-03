@@ -5,18 +5,22 @@ import { Zap, Users } from "lucide-react";
 
 export default function RevenueDashboard() {
   return (
-    <section className="py-24 bg-white">
-      <div className="px-6">
+    <section className="section-space bg-white">
+      <div className="page-shell section-stack">
         <motion.div
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="text-center mb-16"
+          className="section-header"
         >
-          <h2 className="text-4xl md:text-5xl font-bold mb-4">Your Revenue in Real-Time</h2>
+          <h2 className="mb-4 text-4xl font-bold md:text-5xl">
+            Your Revenue in Real-Time
+          </h2>
           <p className="text-lg text-secondary max-w-2xl mx-auto">
-            See exactly how much you're making every single second. Our aggressive analytics help you optimize your content for maximum viewer retention.
+            See exactly how much you&apos;re making every single second. Our
+            aggressive analytics help you optimize your content for maximum
+            viewer retention.
           </p>
         </motion.div>
         <motion.div
@@ -24,13 +28,13 @@ export default function RevenueDashboard() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="grid lg:grid-cols-3 gap-8"
+          className="mx-auto grid w-full max-w-6xl gap-8 lg:grid-cols-3"
         >
           {/* Metrics Card */}
           <div className="lg:col-span-1 p-8 rounded-4xl bg-surface-container-lowest border border-outline-variant/20 shadow-lg">
             <div className="mb-8">
               <span className="text-sm text-secondary uppercase tracking-widest block mb-1">
-                Today's Earnings
+                Today&apos;s Earnings
               </span>
               <div className="flex items-baseline gap-2">
                 <span className="text-4xl font-bold">$1,240.82</span>

@@ -11,9 +11,9 @@ export default function Navbar() {
     <motion.nav
       initial={{ y: -100 }}
       animate={{ y: 0 }}
-      className="  top-0 w-full z-50 bg-[#F9F7F2]/80 backdrop-blur-xl border-b border-[#E2DDD3] shadow-sm"
+      className="top-0 z-50 w-full border-b border-[#E2DDD3] bg-[#F9F7F2]/80 shadow-sm backdrop-blur-xl"
     >
-      <div className="px-6 py-4 flex justify-between items-center w-full">
+      <div className="page-shell flex w-full items-center justify-between gap-6 py-4">
         <div className="flex items-center gap-8">
           <span className="text-2xl font-bold text-[#FF5F40] tracking-tighter">
             StreamPulse
@@ -45,7 +45,7 @@ export default function Navbar() {
             </a>
           </div>
         </div>
-        <div className="flex items-center gap-4">
+        <div className="flex items-center gap-3 sm:gap-4">
           <button className="text-base tracking-tight text-[#4A453E] px-4 py-2 hover:scale-[1.02] hover:text-[#FF5F40] transition-all duration-200 active:scale-95 duration-100 hidden sm:block">
             Log In
           </button>
@@ -65,9 +65,9 @@ export default function Navbar() {
           initial={{ opacity: 0, height: 0 }}
           animate={{ opacity: 1, height: "auto" }}
           exit={{ opacity: 0, height: 0 }}
-          className="md:hidden px-6 py-4 bg-[#F9F7F2]/95 backdrop-blur-xl border-t border-[#E2DDD3]"
+          className="border-t border-[#E2DDD3] bg-[#F9F7F2]/95 py-4 backdrop-blur-xl md:hidden"
         >
-          <div className="flex flex-col gap-4">
+          <div className="page-shell flex flex-col gap-4">
             <a className="text-base tracking-tight text-[#FF5F40] font-semibold" href="#">
               Browse
             </a>

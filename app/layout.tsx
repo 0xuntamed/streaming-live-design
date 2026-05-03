@@ -23,7 +23,7 @@ export default function RootLayout({
       lang="en"
       className={`${spaceGrotesk.variable} h-full antialiased bg-white`}
     >
-      <body className="min-h-full flex flex-col mx-auto max-w-7xl">{children}</body>
+      <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );
 }

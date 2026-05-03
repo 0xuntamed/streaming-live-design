@@ -5,14 +5,14 @@ import { TrendingDown, Bolt, DollarSign } from "lucide-react";
 
 export default function ProblemSolution() {
   return (
-    <section className="bg-surface-container py-24">
-      <div className="px-6">
+    <section className="section-space bg-surface-container">
+      <div className="page-shell">
         <motion.div
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="grid md:grid-cols-2 gap-12"
+          className="mx-auto grid max-w-6xl gap-8 md:grid-cols-2 md:gap-10"
         >
           <div className="p-12 rounded-4xl bg-white border border-outline-variant/30 shadow-sm">
             <TrendingDown className="text-secondary w-10 h-10 mb-6" />
